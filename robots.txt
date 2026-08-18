@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.idrotermoedil.it/sitemap.xml
+Sitemap: https://dawiddroz.github.io/idrotermoedil-genzano/sitemap.xml
