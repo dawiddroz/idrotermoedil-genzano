@@ -1,0 +1,16 @@
+:root {
+  --paper: #F4F1EA;
+  --ink: #16232E;
+  --primary: #0E3A5D;
+  --accent: #E07B39;
+  --deep: #0A1C2B;
+  --line: rgba(22, 35, 46, 0.14);
+  --line-soft: rgba(244, 241, 234, 0.12);
+  --header-h: 72px;
+  --font-display: 'Space+Grotesk', 'Segoe UI', Arial, sans-serif;
+  --font-body: 'Barlow', 'Segoe UI', Arial, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --radius: 3px;
+  --container: 1180px;
+  --shadow-lg: 0 24px 60px rgba(10, 28, 43, 0.22);
+}
